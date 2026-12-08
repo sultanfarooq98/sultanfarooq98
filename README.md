@@ -40,13 +40,6 @@ I help founders and early-stage SaaS and app teams who have users, but not enoug
 | 🖼️ **[Illustrator Artboard Exporter](https://github.com/sultanfarooq98/illustratorArtboardExporter)** | A small tool for exporting Illustrator artboards |
 | 🍽️ **[Zomato EDA Case Study](https://github.com/sultanfarooq98/ZomatoEDACaseStudy)** | Exploratory data analysis of restaurant data |
 
-### 📊 Activity
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sultanfarooq98&show_icons=true&hide_border=true&bg_color=0B1426&title_color=12E08A&icon_color=12E08A&text_color=FFFFFF&border_radius=14" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sultanfarooq98&layout=compact&hide_border=true&bg_color=0B1426&title_color=12E08A&text_color=FFFFFF&border_radius=14" alt="Top languages" />
-</p>
-
 <p align="center">
   <a href="https://www.sultanfarooq.com/">
     <img src="assets/footer.svg" width="100%" alt="Got users who don't stick around? Let's find out why at sultanfarooq.com" />
